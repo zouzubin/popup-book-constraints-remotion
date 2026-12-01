@@ -1,0 +1,25 @@
+{
+  "name": "popup-book-constraints-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion recreation of the Motion Face clip '立体书：约束越多，作品越能脱颖而出' (pop-up book: the more constraints, the more a work stands out).",
+  "scripts": {
+    "start": "remotion studio",
+    "render": "node scripts/render.mjs render out/popup-book.mp4",
+    "still": "node scripts/render.mjs still 660 out/still.png"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.290",
+    "@remotion/three": "4.0.290",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.290",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/three": "0.170.0",
+    "typescript": "5.6.3"
+  }
+}
